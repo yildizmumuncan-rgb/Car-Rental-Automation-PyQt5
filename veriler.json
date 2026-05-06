@@ -1,0 +1,76 @@
+[
+    {
+        "plaka": "34ABC123",
+        "marka": "Toyota",
+        "model": "Corolla",
+        "ucret": 800,
+        "durum": "kirada",
+        "kiralayan": "mmdjfjfjfj",
+        "baslangic_tarihi": "2026-05-06",
+        "bitis_tarihi": "2026-05-07",
+        "tc_no": "28388388383"
+    },
+    {
+        "plaka": "34DEF456",
+        "marka": "Toyota",
+        "model": "Auris",
+        "ucret": 600,
+        "durum": "kirada",
+        "kiralayan": "999499955",
+        "baslangic_tarihi": "2026-05-06",
+        "bitis_tarihi": "2026-05-07",
+        "tc_no": "jxhshhshhs"
+    },
+    {
+        "plaka": "41GHI789",
+        "marka": "Citroen",
+        "model": "C3",
+        "ucret": 550,
+        "durum": "kirada",
+        "kiralayan": "Ahmet Yılmaz",
+        "baslangic_tarihi": "2025-12-22",
+        "bitis_tarihi": "2025-12-27"
+    },
+    {
+        "plaka": "64JKL012",
+        "marka": "Honda",
+        "model": "Civic",
+        "ucret": 850,
+        "durum": "müsait",
+        "kiralayan": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null
+    },
+    {
+        "plaka": "07MNO345",
+        "marka": "Honda",
+        "model": "HRV",
+        "ucret": 900,
+        "durum": "müsait",
+        "kiralayan": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "tc_no": null
+    },
+    {
+        "plaka": "35PQR678",
+        "marka": "BMW",
+        "model": "320i",
+        "ucret": 1200,
+        "durum": "müsait",
+        "kiralayan": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "tc_no": null
+    },
+    {
+        "plaka": "25TUV910",
+        "marka": "Renault",
+        "model": "5008",
+        "ucret": 1100,
+        "durum": "kirada",
+        "kiralayan": "Serkan Demir",
+        "baslangic_tarihi": "2025-12-22",
+        "bitis_tarihi": "2025-12-25"
+    }
+]
