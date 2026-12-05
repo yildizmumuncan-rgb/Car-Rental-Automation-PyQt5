@@ -1,76 +1,284 @@
 [
     {
-        "plaka": "34ABC123",
+        "plaka": "34KMR482",
         "marka": "Toyota",
         "model": "Corolla",
-        "ucret": 800,
+        "ucret": 1800,
         "durum": "kirada",
-        "kiralayan": "mmdjfjfjfj",
-        "baslangic_tarihi": "2026-05-06",
-        "bitis_tarihi": "2026-05-07",
-        "tc_no": "28388388383"
+        "kiralayan": "Mehmet Yıldırım",
+        "tc_no": "48213907652",
+        "baslangic_tarihi": "2026-12-03",
+        "bitis_tarihi": "2026-12-08",
+        "kaporta": {
+            "kaput": {
+                "durum": "boyali",
+                "not": "Küçük park hasarı sonrası boyandı"
+            }
+        },
+        "kiralama_id": 251
     },
     {
-        "plaka": "34DEF456",
-        "marka": "Toyota",
-        "model": "Auris",
-        "ucret": 600,
-        "durum": "kirada",
-        "kiralayan": "999499955",
-        "baslangic_tarihi": "2026-05-06",
-        "bitis_tarihi": "2026-05-07",
-        "tc_no": "jxhshhshhs"
+        "plaka": "34HBT925",
+        "marka": "Fiat",
+        "model": "Egea",
+        "ucret": 1400,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {},
+        "kiralama_id": null
     },
     {
-        "plaka": "41GHI789",
+        "plaka": "06DFN371",
+        "marka": "Renault",
+        "model": "Clio",
+        "ucret": 1300,
+        "durum": "kirada",
+        "kiralayan": "Elif Kaya",
+        "tc_no": "31574820963",
+        "baslangic_tarihi": "2026-12-04",
+        "bitis_tarihi": "2026-12-07",
+        "kaporta": {
+            "arka_tampon": {
+                "durum": "ezik",
+                "not": "Hafif ezik, çatlak yok"
+            }
+        },
+        "kiralama_id": 252
+    },
+    {
+        "plaka": "35SL6481",
+        "marka": "Hyundai",
+        "model": "i20",
+        "ucret": 1350,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {},
+        "kiralama_id": null
+    },
+    {
+        "plaka": "34ZY205",
         "marka": "Citroen",
         "model": "C3",
-        "ucret": 550,
-        "durum": "kirada",
-        "kiralayan": "Ahmet Yılmaz",
-        "baslangic_tarihi": "2025-12-22",
-        "bitis_tarihi": "2025-12-27"
-    },
-    {
-        "plaka": "64JKL012",
-        "marka": "Honda",
-        "model": "Civic",
-        "ucret": 850,
+        "ucret": 1500,
         "durum": "müsait",
         "kiralayan": null,
-        "baslangic_tarihi": null,
-        "bitis_tarihi": null
-    },
-    {
-        "plaka": "07MNO345",
-        "marka": "Honda",
-        "model": "HRV",
-        "ucret": 900,
-        "durum": "müsait",
-        "kiralayan": null,
+        "tc_no": null,
         "baslangic_tarihi": null,
         "bitis_tarihi": null,
-        "tc_no": null
+        "kaporta": {
+            "sol_on_kapi": {
+                "durum": "cizik",
+                "not": ""
+            }
+        },
+        "kiralama_id": null
     },
     {
-        "plaka": "35PQR678",
+        "plaka": "16ELT539",
+        "marka": "Dacia",
+        "model": "Duster",
+        "ucret": 2100,
+        "durum": "kirada",
+        "kiralayan": "Burak Demirtaş",
+        "tc_no": "62947103851",
+        "baslangic_tarihi": "2026-12-01",
+        "bitis_tarihi": "2026-12-12",
+        "kaporta": {
+            "sag_on_camurluk": {
+                "durum": "degisen",
+                "not": "2024 kazası sonrası değişti"
+            },
+            "sag_on_kapi": {
+                "durum": "boyali",
+                "not": ""
+            }
+        },
+        "kiralama_id": 247
+    },
+    {
+        "plaka": "34PRS716",
+        "marka": "Volkswagen",
+        "model": "Passat",
+        "ucret": 3200,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {
+            "sol_arka_kapi": {
+                "durum": "cizik",
+                "not": "Anahtar çizgisi"
+            }
+        },
+        "kiralama_id": null
+    },
+    {
+        "plaka": "07GNK284",
+        "marka": "Togg",
+        "model": "T10X",
+        "ucret": 3000,
+        "durum": "kirada",
+        "kiralayan": "Zeynep Arslan",
+        "tc_no": "27085316494",
+        "baslangic_tarihi": "2026-12-05",
+        "bitis_tarihi": "2026-12-09",
+        "kaporta": {},
+        "kiralama_id": 254
+    },
+    {
+        "plaka": "34BNY481",
         "marka": "BMW",
         "model": "320i",
-        "ucret": 1200,
+        "ucret": 3800,
         "durum": "müsait",
         "kiralayan": null,
+        "tc_no": null,
         "baslangic_tarihi": null,
         "bitis_tarihi": null,
-        "tc_no": null
+        "kaporta": {
+            "on_tampon": {
+                "durum": "cizik",
+                "not": "Alt kısımda yüzeysel çizik"
+            }
+        },
+        "kiralama_id": null
     },
     {
-        "plaka": "25TUV910",
-        "marka": "Renault",
-        "model": "5008",
-        "ucret": 1100,
+        "plaka": "34CDM593",
+        "marka": "Mercedes-Benz",
+        "model": "C 180",
+        "ucret": 4200,
         "durum": "kirada",
-        "kiralayan": "Serkan Demir",
-        "baslangic_tarihi": "2025-12-22",
-        "bitis_tarihi": "2025-12-25"
+        "kiralayan": "Ahmet Can Öztürk",
+        "tc_no": "55390281747",
+        "baslangic_tarihi": "2026-12-02",
+        "bitis_tarihi": "2026-12-06",
+        "kaporta": {},
+        "kiralama_id": 249
+    },
+    {
+        "plaka": "06H7392",
+        "marka": "Ford",
+        "model": "Courier",
+        "ucret": 1700,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {},
+        "kiralama_id": null
+    },
+    {
+        "plaka": "35TRK168",
+        "marka": "Peugeot",
+        "model": "3008",
+        "ucret": 2900,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {},
+        "kiralama_id": null
+    },
+    {
+        "plaka": "41UVY345",
+        "marka": "Skoda",
+        "model": "Octavia",
+        "ucret": 2200,
+        "durum": "kirada",
+        "kiralayan": "Seda Çelik",
+        "tc_no": "74128095336",
+        "baslangic_tarihi": "2026-12-04",
+        "bitis_tarihi": "2026-12-11",
+        "kaporta": {
+            "tavan": {
+                "durum": "boyali",
+                "not": "Dolu hasarı onarıldı"
+            }
+        },
+        "kiralama_id": 253
+    },
+    {
+        "plaka": "34EFL807",
+        "marka": "Honda",
+        "model": "Civic",
+        "ucret": 2400,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {},
+        "kiralama_id": null
+    },
+    {
+        "plaka": "26ABR612",
+        "marka": "Nissan",
+        "model": "Qashqai",
+        "ucret": 2600,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {
+            "bagaj": {
+                "durum": "ezik",
+                "not": "Arkadan hafif darbe"
+            },
+            "arka_tampon": {
+                "durum": "boyali",
+                "not": ""
+            }
+        },
+        "kiralama_id": null
+    },
+    {
+        "plaka": "34NTS274",
+        "marka": "Kia",
+        "model": "Sportage",
+        "ucret": 2700,
+        "durum": "kirada",
+        "kiralayan": "Emre Aydın",
+        "tc_no": "19463728205",
+        "baslangic_tarihi": "2026-12-05",
+        "bitis_tarihi": "2026-12-07",
+        "kaporta": {},
+        "kiralama_id": 255
+    },
+    {
+        "plaka": "34JRZ950",
+        "marka": "Tesla",
+        "model": "Model Y",
+        "ucret": 4500,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {},
+        "kiralama_id": null
+    },
+    {
+        "plaka": "34OPL136",
+        "marka": "Opel",
+        "model": "Corsa",
+        "ucret": 1450,
+        "durum": "müsait",
+        "kiralayan": null,
+        "tc_no": null,
+        "baslangic_tarihi": null,
+        "bitis_tarihi": null,
+        "kaporta": {},
+        "kiralama_id": null
     }
 ]
